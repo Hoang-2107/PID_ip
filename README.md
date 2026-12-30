@@ -89,8 +89,6 @@ vvp tb_axi.vvp
 | `tb_pid_ip`  |              46 067 | PASS      |
 | `tb_pid_axi` |               2 911 | PASS      |
 
-![Dạng sóng mô phỏng](results/mo_phong.png)
-
 ## 8. Kiểm thử trên kit
 
 Chương trình tự chạy hai phần sau khi nạp:
@@ -107,10 +105,6 @@ Chương trình tự chạy hai phần sau khi nạp:
 
 Các giá trị in qua UART trùng từng số với mô phỏng.
 
-![Kết quả UART](results/uart_kit.png)
-
-![Kit Arty A7-35T](results/kit.jpg)
-
 ## 9. Tài nguyên và timing
 
 | Chỉ tiêu       | Giá trị                         |
@@ -119,8 +113,6 @@ Các giá trị in qua UART trùng từng số với mô phỏng.
 | Toàn hệ thống | 1666 LUT, 1722 FF, 2 DSP, 16 BRAM |
 | Clock            | 100 MHz, WNS = +0,800 ns          |
 | Độ trễ lõi   | 5 chu kỳ (50 ns)                 |
-
-![Báo cáo timing](results/timing.png)
 
 ## 10. Báo cáo
 
