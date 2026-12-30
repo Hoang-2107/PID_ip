@@ -1,0 +1,4 @@
+domain_path: D:/pid_ip/vitis_ws/pid_platform/export/pid_platform/sw/standalone_microblaze_0
+app_src_dir: D:\ADM\2026.1\Vitis\data\embeddedsw\lib\sw_apps\empty_application
+template: empty_application
+lang: c
